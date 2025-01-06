@@ -1,6 +1,7 @@
-## 📝 우리 팀
+## 📝 팀 규칙 및 목표
 - [그라운드 룰](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%E2%80%90-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [팀/개인 목표](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%E2%80%90-%ED%8C%80-%EB%AA%A9%ED%91%9C)
+- [리팩토링 목표](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EB%AA%A9%ED%91%9C)
 
 ## 📙 회의 내용
 - [2025.01.06 회의](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/%5B2025%E2%80%9001%E2%80%9006%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D)
