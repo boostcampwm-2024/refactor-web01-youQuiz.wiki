@@ -7,6 +7,9 @@
 - [팀/개인 목표](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%E2%80%90-%ED%8C%80-%EB%AA%A9%ED%91%9C)
 - [리팩토링 목표](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EB%AA%A9%ED%91%9C)
 
+## 🗒️ 멘토링 일지
+- [인공지능 기획 방향성]()
+
 ## 📙 회의 내용
 - [2025.01.06 회의](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/%5B2025%E2%80%9001%E2%80%9006%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
