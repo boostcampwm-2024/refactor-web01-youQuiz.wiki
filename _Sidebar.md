@@ -1,6 +1,6 @@
 ## 👋 You-Quiz 서비스 소개
-- [서비스 소개]()
-- [서비스 흐름]()
+- [서비스 소개](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%86%8C%EA%B0%9C)
+- [서비스 흐름](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%9D%90%EB%A6%84)
 
 ## 📝 팀 규칙 및 목표
 - [그라운드 룰](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%E2%80%90-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
