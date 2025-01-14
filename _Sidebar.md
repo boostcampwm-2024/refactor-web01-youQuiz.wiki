@@ -14,7 +14,8 @@
 - [2025.01.06 회의](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/%5B2025%E2%80%9001%E2%80%9006%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ## 🗓️ 주간 계획
-- [주간 계획](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
+- [1주차 주간 계획](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
+- [2주차 주간 계획]()
 
 ## 🌈 데일리 스크럼
 <details>
