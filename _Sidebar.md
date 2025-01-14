@@ -15,7 +15,7 @@
 
 ## 🗓️ 주간 계획
 - [1주차 주간 계획](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
-- [2주차 주간 계획]()
+- [2주차 주간 계획](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
 
 ## 🌈 데일리 스크럼
 <details>
