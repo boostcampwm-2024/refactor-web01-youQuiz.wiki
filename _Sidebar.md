@@ -21,6 +21,7 @@
 
 ## 📔릴리즈 노트
 - [2주차 릴리즈 노트](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-v1.1.0)
+- [4주차 릴리즈 노트](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/%F0%9F%93%9D-4%EC%A3%BC%EC%B0%A8-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8:-AI-%ED%80%B4%EC%A6%88-%EC%9E%90%EB%8F%99-%EC%83%9D%EC%84%B1-%EA%B8%B0%EB%8A%A5)
 
 ## 🌈 데일리 스크럼
 <details>
