@@ -49,6 +49,11 @@
    - "반드시 유효한 JSON 형식으로 출력해야 하며, 텍스트 형식이 아닌 JSON 객체를 반환해야 해."
    - "response_format": "json" 옵션을 강조하여 AI가 JSON으로 일관되게 응답하도록 설계.
 
+- Chat PlayGround를 활용한 프롬프트 성능 확인
+  - 원하는 JSON 객체를 반환해주는지
+  - 유저의 요구사항에 맞는 주제, 문제 개수, 선택지 개수가 주어지는지 확인
+<img width="1502" alt="image" src="https://github.com/user-attachments/assets/36f64dac-0033-468a-9311-b30d9ebb6e68" />
+
 🔄 API 개발
 
 - 퀴즈 생성 엔드포인트
