@@ -18,6 +18,7 @@
 - [2주차 주간 계획](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
 - [3주차 주간 계획](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/3%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
 - [4주차 주간 계획](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/4%EC%A3%BC%EC%B0%A8-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EA%B3%84%ED%9A%8D)
+- [5주차 주간 계획](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/5%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
 
 ## 📔릴리즈 노트
 - [2주차 릴리즈 노트](https://github.com/boostcampwm-2024/refactor-web01-youQuiz/wiki/%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-v1.1.0)
